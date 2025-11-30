@@ -1,0 +1,9 @@
+version: '3.5'
+
+services:
+  api.plantdoctor:
+    container_name: api.plantdoctor
+    image: api.plantdoctor
+    ports:
+      - "9123:80"
+    restart: always

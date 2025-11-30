@@ -1,0 +1,60 @@
+# ---- PYTHON ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+*.log
+
+# Virtual environments
+venv/
+entorno/
+.env/
+.venv/
+env/
+ENV/
+
+# ---- FASTAPI / UVICORN ----
+# Uvicorn reload directory
+reload/
+# Uvicorn generated files
+*.pid
+
+# ---- EDITORS ----
+# VSCode
+.code/
+# JetBrains
+.idea/
+
+# ---- ENV FILES (IMPORTANT) ----
+# Environment variables
+*.env
+
+# ---- CACHE ----
+.cache/
+pytest_cache/
+dist/
+build/
+pip-wheel-metadata/
+
+# ---- TESTS ----
+coverage/
+htmlcov/
+.tox/
+
+# ---- DATABASES ----
+*.db
+*.sqlite3
+
+# ---- DOCKER ----
+# Docker compose local overrides
+docker-compose.override.yml
+
+# ---- OS FILES ----
+# macOS / Windows
+.DS_Store
+Thumbs.db
+config.bat
+node_modules
